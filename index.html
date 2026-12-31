@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World!</h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html><!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1b1028">
+<title>Kanishka's Pookie World 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--pink:#ff8fbd;--rose:#ff5e9d;--lav:#c5a5ff;--cream:#fff5fb;--ink:#28152f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(circle at 15% 10%,#54305f 0,transparent 30%),radial-gradient(circle at 85% 40%,#47234d 0,transparent 28%),linear-gradient(145deg,#160e25,#2a1537 55%,#160e25);overflow-x:hidden}
+button{font:inherit}
+a{color:inherit}
+.nav{position:fixed;z-index:20;top:12px;left:50%;transform:translateX(-50%);width:min(94%,900px);display:flex;justify-content:center;gap:7px;flex-wrap:wrap;padding:9px;background:#21142bc9;border:1px solid #ffffff24;border-radius:30px;backdrop-filter:blur(14px)}
+.nav a,.nav button{border:0;background:transparent;color:#ffeaf4;text-decoration:none;font-size:.78rem;padding:8px 11px;border-radius:20px;cursor:pointer}
+.nav a:hover,.nav button:hover{background:#ffffff20}
+section{position:relative;padding:95px 20px;min-height:75vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.wrap{width:min(100%,980px);margin:auto;text-align:center;position:relative;z-index:2}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:.72rem;color:#e8c9ff}
+h1,h2,h3{font-family:'Playfair Display',serif}
+h1{font-size:clamp(2.6rem,9vw,6rem);line-height:1.02;margin:14px 0;color:#fff4fa;text-shadow:0 0 28px #ff8fbd66}
+h2{font-size:clamp(2rem,6vw,3.5rem);margin:0 0 14px}
+.script{font-family:'Great Vibes',cursive;color:#ffacd0;font-size:clamp(2rem,6vw,3.5rem)}
+.lead{max-width:650px;margin:12px auto 25px;color:#f2ddeb;line-height:1.8}
+.btn{border:1px solid #ffffff55;background:linear-gradient(135deg,#ff7eaf,#b78bff);color:#29152e;padding:13px 23px;border-radius:28px;font-weight:700;cursor:pointer;box-shadow:0 9px 28px #ff70ae35;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 34px #ff70ae65}
+.btn.ghost{background:#ffffff12;color:#fff;border-color:#ffffff45}
+.hero{min-height:100vh;padding-top:130px}
+.hero-card{padding:clamp(25px,6vw,55px);border:1px solid #ffffff25;background:linear-gradient(145deg,#ffffff12,#ffffff06);border-radius:34px;box-shadow:0 25px 80px #0005;backdrop-filter:blur(12px)}
+.hero-flower{font-size:2rem;letter-spacing:12px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.scroll{margin-top:35px;color:#e8c9ff;font-size:.8rem;letter-spacing:2px}
+.gift-area{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;text-align:left}
+.gift-box{width:min(260px,70vw);height:220px;margin:25px auto 10px;position:relative;cursor:pointer;filter:drop-shadow(0 20px 25px #0005);transition:.3s}
+.gift-box:hover{transform:translateY(-7px) rotate(-2deg)}
+.box-base{position:absolute;bottom:0;left:10%;width:80%;height:145px;background:linear-gradient(135deg,#ff8fbd,#d34f94);border:3px solid #ffd2e5;border-radius:9px 9px 20px 20px}
+.box-base:before{content:"";position:absolute;left:39%;height:100%;width:22%;background:#ffe3a8}
+.box-lid{position:absolute;top:45px;left:4%;width:92%;height:42px;background:linear-gradient(135deg,#ffb1d0,#f06ba4);border:3px solid #ffe0ed;border-radius:9px;z-index:2;transition:transform .8s}
+.ribbon{position:absolute;z-index:3;top:0;left:38%;width:24%;height:100%;background:#ffe3a8}
+.bow{position:absolute;z-index:4;top:15px;left:36%;font-size:45px;color:#ffe3a8}
+.gift-box.open .box-lid{transform:translateY(-100px) rotate(-15deg)}
+.gift-box.open .bow{transform:translateY(-100px) rotate(-15deg);transition:.8s}
+.hint{font-size:.82rem;color:#e9cce4;text-align:center}
+.panel{background:#ffffff0d;border:1px solid #ffffff24;border-radius:26px;padding:25px;box-shadow:0 15px 50px #0002}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.note{min-height:245px;text-align:left;padding:23px;border-radius:20px;background:linear-gradient(150deg,#fff1f8,#e8d8ff);color:#442344;box-shadow:0 15px 35px #0002;transform:rotate(var(--r));transition:.25s}
+.note:hover{transform:translateY(-8px) rotate(0)}
+.note .emoji{font-size:1.8rem}.note h3{font-size:1.2rem;margin:12px 0}.note p{font-size:.91rem;line-height:1.7}.sign{font-family:'Great Vibes';font-size:1.7rem;color:#c34480}
+.garden{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}
+.flower-card{padding:25px 12px;border:1px solid #ffffff24;background:#ffffff0d;border-radius:20px;cursor:pointer;transition:.25s}
+.flower-card:hover{transform:translateY(-6px);background:#ffffff18}
+.flower-card .big{font-size:3rem;display:block;animation:sway 3s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(8deg) scale(1.08)}}
+.flower-card small{color:#f4cfe7}
+.sky{background:linear-gradient(180deg,#171329,#25163b 70%,#351a43)}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:55px 55px;opacity:.35;animation:twinkle 4s infinite alternate}
+@keyframes twinkle{to{opacity:.7}}
+.moon{font-size:5rem;filter:drop-shadow(0 0 25px #fff5c5);margin:10px}
+.surprise{padding:35px;border-radius:28px;background:linear-gradient(135deg,#ff8fbd25,#b89bff22);border:1px solid #ffffff35}
+footer{text-align:center;padding:35px 15px;color:#d9b9d4;font-size:.85rem}
+.butterfly{position:fixed;z-index:50;pointer-events:none;font-size:25px;animation:fly 2.4s ease-out forwards;filter:drop-shadow(0 0 8px #ffb7df)}
+@keyframes fly{0%{opacity:0;transform:translate(0,0) scale(.5) rotate(0)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-170px) scale(1.2) rotate(var(--rot))}}
+.petal{position:fixed;z-index:1;top:-30px;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(620deg);opacity:.1}}
+.heart{position:fixed;z-index:1;pointer-events:none;animation:heartup 2s ease-out forwards}
+@keyframes heartup{to{transform:translateY(-130px) scale(1.7);opacity:0}}
+.modal{position:fixed;inset:0;background:#10091bd9;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-card{width:min(100%,480px);background:linear-gradient(145deg,#fff1f8,#e8d8ff);color:#40233e;padding:30px;border-radius:25px;text-align:center;position:relative}
+.close{position:absolute;right:13px;top:10px;border:0;background:transparent;font-size:1.5rem;cursor:pointer;color:#56324f}
+#toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#fff0f7;color:#4a2542;padding:12px 18px;border-radius:25px;z-index:90;transition:.3s;max-width:90%;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){.gift-area{grid-template-columns:1fr;text-align:center}.notes{grid-template-columns:1fr}.note{min-height:0;transform:none}.garden{grid-template-columns:1fr 1fr}.nav{gap:1px}.nav a,.nav button{font-size:.7rem;padding:7px 8px}section{padding:85px 17px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main navigation">
+<a href="#home">Home</a><a href="#gift">Gift Box</a><a href="#letters">Letters</a><a href="#garden">Garden</a><a href="#sky">Night Sky</a><a href="#final">Surprise</a>
+<button id="musicBtn" type="button">♫ Music: Off</button>
+</nav>
+
+<section class="hero" id="home">
+<div class="wrap hero-card">
+<div class="hero-flower">🌷 🌸 🦋 🌸 🌷</div>
+<div class="eyebrow">A tiny world made with love</div>
+<h1>Kanishka's<br><span class="script">Pookie World</span></h1>
+<p class="lead">A little place full of flowers, butterflies, sweet notes and smiles — made especially for you.</p>
+<button class="btn" onclick="document.querySelector('#gift').scrollIntoView({behavior:'smooth'})">Open your little world ✨</button>
+<div class="scroll">SCROLL DOWN · THERE'S MORE MAGIC</div>
+</div>
+</section>
+
+<section id="gift">
+<div class="wrap gift-area">
+<div>
+<div class="eyebrow">A gift from Abhishek</div>
+<h2>Your Pookie Box 🎁</h2>
+<p class="lead">Kanishka, is box ke andar tumhare liye kuch chhoti-chhoti khushiyan chhupi hain. Box par tap karo aur surprise dekho!</p>
+<button class="btn ghost" onclick="openGift()">Open the gift box</button>
+</div>
+<div>
+<div class="gift-box" id="giftBox" onclick="openGift()" role="button" tabindex="0" aria-label="Open gift box">
+<div class="box-base"><div class="ribbon"></div></div><div class="box-lid"><div class="ribbon"></div></div><div class="bow">🎀</div>
+</div>
+<div class="hint">Tap the box to open 💗</div>
+</div>
+</div>
+</section>
+
+<section id="letters">
+<div class="wrap">
+<div class="eyebrow">Words from my heart</div><h2>Little Letters for You 💌</h2>
+<p class="lead">Har envelope mein Abhishek ki taraf se ek chhota sa paigaam hai. Kisi bhi letter par tap karo.</p>
+<div class="notes">
+<article class="note" style="--r:-1deg"><div class="emoji">💌</div><h3>A Little Note</h3><p>Dear Kanishka ❤️<br><br>Pata nahi main apni feelings ko words mein kitna achhe se bata paunga, lekin itna zaroor kehna chahta hoon ki tum mere liye bahut special ho.<br><br>Tumhari smile hamesha aise hi bani rahe. ❤️</p><div class="sign">Abhishek</div></article>
+<article class="note" style="--r:1deg"><div class="emoji">🌸</div><h3>Ek Chhota Sa Paigaam</h3><p>Dear Kanishka 🌸<br><br>Tum meri zindagi ka ek bahut pyara hissa ho.<br><br>Kabhi udaas mat hona, hamesha muskurate rehna. Tumhari khushi mere liye bahut maayne rakhti hai.<br><br>Aur haan, ye chhoti si website sirf tumhare liye banayi hai.</p><div class="sign">Abhishek ❤️</div></article>
+<article class="note" style="--r:-.5deg"><div class="emoji">🎆</div><h3>A New Year Wish</h3><p>Hey Kanishka! 🦋<br><br>A new year, new memories and countless reasons to smile.<br><br>I hope 2027 brings happiness, success and beautiful moments into your life.<br><br>Keep smiling, keep shining and never stop being yourself.<br><br>Happy New Year 2027! ❤️</p><div class="sign">From Abhishek</div></article>
+</div>
+</div>
+</section>
+
+<section id="garden">
+<div class="wrap">
+<div class="eyebrow">A garden just for you</div><h2>Bloom & Butterfly Garden 🌷</h2>
+<p class="lead">Flowers par tap karo — har flower ke saath ek pyaari si wish milegi. Aur poori website par tap karogi to butterflies bhi udengi! 🦋</p>
+<div class="garden">
+<div class="flower-card" onclick="showToast('May your days bloom with happiness! 🌷')"><span class="big">🌷</span><b>Tulip of Joy</b><br><small>Tap for a wish</small></div>
+<div class="flower-card" onclick="showToast('You deserve all the little joys in life. 🌹')"><span class="big">🌹</span><b>Rose of Love</b><br><small>Tap for a wish</small></div>
+<div class="flower-card" onclick="showToast('Keep growing, glowing and being you. 🌻')"><span class="big">🌻</span><b>Sunflower Smile</b><br><small>Tap for a wish</small></div>
+<div class="flower-card" onclick="showToast('May your dreams find their wings. 🪻')"><span class="big">🪻</span><b>Dream Flower</b><br><small>Tap for a wish</small></div>
+<div class="flower-card" onclick="showToast('A little reminder: you are appreciated. 🌸')"><span class="big">🌸</span><b>Sweet Blossom</b><br><small>Tap for a wish</small></div>
+<div class="flower-card" onclick="showToast('Sending you a pocketful of sunshine. 🌼')"><span class="big">🌼</span><b>Sunshine</b><br><small>Tap for a wish</small></div>
+</div>
+</div>
+</section>
+
+<section class="sky" id="sky">
+<div class="stars"></div>
+<div class="wrap">
+<div class="eyebrow">A little pause under the stars</div><div class="moon">🌙</div>
+<h2>Make a Little Wish</h2>
+<p class="lead">Raat ke aasmaan ko dekho, ek wish maango… aur umeed rakho ki aane wala saal tumhare liye dher saari khushiyan laaye. ✨</p>
+<button class="btn" onclick="wish()">Make a wish ⭐</button>
+</div>
+</section>
+
+<section id="final">
+<div class="wrap surprise">
+<div class="eyebrow">One last thing...</div><div style="font-size:3rem">💗 🦋 💗</div>
+<h2>Keep Smiling, Kanishka</h2>
+<p class="lead">This little world may be made of pixels, but the wishes inside it are real. May your year be full of laughter, lovely surprises and beautiful moments.</p>
+<div class="script">Happy New Year 2027!</div>
+<p style="margin-top:22px">With lots of good wishes,<br><b style="font-size:1.25rem">Abhishek ❤️</b></p>
+<button class="btn" onclick="celebrate()">Send a little more magic ✨</button>
+</div>
+</section>
+<footer>Made with care by Abhishek · Just for Kanishka 🦋</footer>
+
+<div class="modal" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modal-card"><button class="close" onclick="closeGift()" aria-label="Close">×</button><div style="font-size:3rem">🌸🦋🎀</div><h2 id="modalTitle">A gift for you, Kanishka!</h2><p>Abhishek ne ye chhoti si Pookie Box tumhare liye banayi hai. Isme flowers, butterflies aur bahut saari warm wishes hain. Hamesha khush rehna! ❤️</p><button class="btn" onclick="closeGift()">Aww, thank you 💗</button></div>
+</div>
+<div id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+function butterfly(x,y){
+ const el=document.createElement('span');el.className='butterfly';el.textContent=['🦋','🦋','💗'][Math.floor(Math.random()*3)];
+ el.style.left=x+'px';el.style.top=y+'px';el.style.setProperty('--dx',(Math.random()*150-75)+'px');el.style.setProperty('--rot',(Math.random()*100-50)+'deg');
+ document.body.appendChild(el);setTimeout(()=>el.remove(),2500);
+}
+function burst(x,y){for(let i=0;i<5;i++)setTimeout(()=>butterfly(x+(Math.random()*45-22),y+(Math.random()*35-17)),i*90)}
+document.addEventListener('pointerdown',e=>{
+ if(e.target.closest('button,a,.gift-box,.flower-card,.modal-card')){burst(e.clientX,e.clientY);return}
+ burst(e.clientX,e.clientY);
+ const h=document.createElement('span');h.className='heart';h.textContent='💗';h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';h.style.fontSize='20px';document.body.appendChild(h);setTimeout(()=>h.remove(),2100);
+});
+function openGift(){const box=$('#giftBox');box.classList.add('open');$('#giftModal').classList.add('show');for(let i=0;i<16;i++)setTimeout(()=>butterfly(innerWidth/2+(Math.random()*180-90),innerHeight/2+50),i*70)}
+function closeGift(){$('#giftModal').classList.remove('show')}
+$('#giftModal').addEventListener('click',e=>{if(e.target.id==='giftModal')closeGift()});
+$('#giftBox').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+let toastTimer;
+function showToast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+function wish(){showToast('May your sweetest wishes come true, Kanishka! ✨');celebrate()}
+function celebrate(){for(let i=0;i<30;i++)setTimeout(()=>{const x=Math.random()*innerWidth,y=innerHeight*(.45+Math.random()*.45);butterfly(x,y)},i*55);showToast('A little sparkle, just for you! 🦋')}
+function petals(){const p=document.createElement('span');p.className='petal';p.textContent=['🌸','🌷','💮','✨'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*15)+'px';p.style.animationDuration=(8+Math.random()*8)+'s';p.style.setProperty('--drift',(Math.random()*160-80)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),17000)}
+setInterval(petals,850);
+
+// A tiny built-in chime loop; no song file or external audio is required.
+let audioCtx=null,musicOn=false,musicTimer=null,step=0;
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];
+function playNote(){
+ if(!musicOn||!audioCtx)return;
+ const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+ osc.type='sine';osc.frequency.value=melody[step++%melody.length];
+ gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+ gain.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.08);
+ gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.65);
+ osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.7);
+}
+$('#musicBtn').addEventListener('click',async()=>{
+ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==='suspended')await audioCtx.resume();
+ musicOn=!musicOn;$('#musicBtn').textContent=musicOn?'♫ Music: On':'♫ Music: Off';
+ if(musicOn){playNote();musicTimer=setInterval(playNote,750)}else clearInterval(musicTimer);
+});
+</script>
+</body>
+</html>
